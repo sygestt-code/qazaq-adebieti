@@ -1,7 +1,7 @@
 // Барлық беттің орналасуын тексереді: көлденең сырғу, жүктелмеген сурет, атаусыз батырма, контраст, тақырып реті.
 window.QA_LAYOUT = async () => {
   const wait = (ms) => new Promise((r) => { const e = performance.now() + ms; const c = new MessageChannel(); c.port1.onmessage = () => (performance.now() > e ? r() : c.port2.postMessage(0)); c.port2.postMessage(0); });
-  const C = window.QA_CATALOG, bad = [], routes = ['/', '/synyptar', '/avtorlar', '/izdeu', '/natizhe', '/turaly', '/joq'];
+  const C = window.QA_CATALOG, bad = [], routes = ['/', '/synyptar', '/avtorlar', '/izdeu', '/natizhe', '/turaly', '/nusqaulyq', '/joq'];
   for (let g = 5; g < 12; g++) routes.push('/synyp/' + g);
   Object.keys(C.authors).forEach((a) => routes.push('/avtor/' + a));
   C.works.forEach((w) => { routes.push('/shygarma/' + w.id, `/shygarma/${w.id}/tapsyrma/1`); });
