@@ -1,0 +1,12 @@
+{
+  "name": "qazaq-adebieti",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Қазақ әдебиеті: 5-11 сыныптарға арналған интерактивті оқу сайты",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "start": "node tools/build.mjs && node tools/serve.mjs"
+  }
+}
